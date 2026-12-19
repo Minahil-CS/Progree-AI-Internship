@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+pillow
+joblib
+scikit-learn
+nltk
+opencv-python        # use opencv-python-headless on a server without a display

@@ -1,0 +1,19 @@
+[bench] finished random 20x20 density=0.1
+[bench] finished random 20x20 density=0.2
+[bench] finished random 20x20 density=0.3
+[bench] finished random 50x50 density=0.1
+[bench] finished random 50x50 density=0.2
+[bench] finished random 50x50 density=0.3
+[bench] finished random 100x100 density=0.1
+[bench] finished random 100x100 density=0.2
+[bench] finished random 100x100 density=0.3
+[bench] finished maze 21x21 density=None
+[bench] finished maze 51x51 density=None
+[bench] finished maze 101x101 density=None
+[viz] Random obstacles 30x30, 20%    Dijkstra  steps=58 expanded=704 density=0.992 time=1.86ms
+[viz] Random obstacles 30x30, 20%    A*        steps=58 expanded=127 density=0.179 time=0.86ms
+[viz] Random obstacles 30x30, 35%    Dijkstra  steps=60 expanded=484 density=0.813 time=2.90ms
+[viz] Random obstacles 30x30, 35%    A*        steps=60 expanded=142 density=0.239 time=0.80ms
+[viz] Maze with loops 31x31          Dijkstra  steps=80 expanded=540 density=0.987 time=2.34ms
+[viz] Maze with loops 31x31          A*        steps=80 expanded=345 density=0.631 time=0.96ms
+[overall] {"runs_per_algorithm": 60, "all_paths_optimal_and_equal": true, "mean_expanded_A*": 641.2666666666667, "mean_expanded_Dijkstra": 3141.0, "node_reduction_pct": 79.58399660405391, "mean_runtime_ms_A*": 2.9523, "mean_runtime_ms_Dijkstra": 11.603366666666666, "runtime_reduction_pct": 74.5565223886171}

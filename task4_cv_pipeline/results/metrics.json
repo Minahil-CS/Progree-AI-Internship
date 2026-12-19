@@ -1,0 +1,122 @@
+{
+  "adaptive": {
+    "method": "adaptive",
+    "frames": 300,
+    "precision": 0.9906728847435043,
+    "recall": 0.8420158550396376,
+    "f1": 0.9103152739516376,
+    "mean_iou": 0.9295823227989505,
+    "per_class": {
+      "triangle": {
+        "precision": 1.0,
+        "recall": 0.8071065989847716,
+        "f1": 0.8932584269662921,
+        "tp": 477,
+        "fp": 0,
+        "fn": 114
+      },
+      "square": {
+        "precision": 1.0,
+        "recall": 0.8361486486486487,
+        "f1": 0.9107635694572217,
+        "tp": 495,
+        "fp": 0,
+        "fn": 97
+      },
+      "pentagon": {
+        "precision": 0.9548611111111112,
+        "recall": 0.9166666666666666,
+        "f1": 0.935374149659864,
+        "tp": 275,
+        "fp": 13,
+        "fn": 25
+      },
+      "circle": {
+        "precision": 0.995850622406639,
+        "recall": 0.8480565371024735,
+        "f1": 0.916030534351145,
+        "tp": 240,
+        "fp": 1,
+        "fn": 43
+      }
+    },
+    "exact_count_frames_pct": 55.333333333333336,
+    "id_switches": 10,
+    "unique_track_ids": 13,
+    "gt_objects": 6,
+    "latency_mean_ms": 2.790333333333333,
+    "latency_median_ms": 2.3975,
+    "latency_p95_ms": 3.8555000000000006,
+    "latency_max_ms": 39.511,
+    "fps_mean": 358.3801218492415,
+    "stage_ms": {
+      "grayscale": 0.2640479999778715,
+      "gaussian_blur": 0.2668859999660829,
+      "threshold": 1.071778333450008,
+      "morphology": 0.5487903332929515,
+      "contours": 0.2868803332967218,
+      "classify": 0.2141716667028959
+    }
+  },
+  "global_otsu": {
+    "method": "otsu",
+    "frames": 300,
+    "precision": 0.9926160337552743,
+    "recall": 0.5328425821064553,
+    "f1": 0.6934414148857775,
+    "mean_iou": 0.9384736881588593,
+    "per_class": {
+      "triangle": {
+        "precision": 1.0,
+        "recall": 0.688663282571912,
+        "f1": 0.8156312625250501,
+        "tp": 407,
+        "fp": 0,
+        "fn": 184
+      },
+      "square": {
+        "precision": 1.0,
+        "recall": 0.27702702702702703,
+        "f1": 0.43386243386243384,
+        "tp": 164,
+        "fp": 0,
+        "fn": 428
+      },
+      "pentagon": {
+        "precision": 0.9492753623188406,
+        "recall": 0.43666666666666665,
+        "f1": 0.5981735159817352,
+        "tp": 131,
+        "fp": 7,
+        "fn": 169
+      },
+      "circle": {
+        "precision": 1.0,
+        "recall": 0.8445229681978799,
+        "f1": 0.9157088122605364,
+        "tp": 239,
+        "fp": 0,
+        "fn": 44
+      }
+    },
+    "exact_count_frames_pct": 0.0,
+    "id_switches": 5,
+    "unique_track_ids": 9,
+    "gt_objects": 6,
+    "latency_mean_ms": 1.857346666666667,
+    "latency_median_ms": 1.7755,
+    "latency_p95_ms": 2.4538000000000006,
+    "latency_max_ms": 4.066,
+    "fps_mean": 538.4024522437024,
+    "stage_ms": {
+      "grayscale": 0.19461899994591172,
+      "gaussian_blur": 0.16743633327375088,
+      "threshold": 0.29812033334261895,
+      "morphology": 0.6231826667014199,
+      "contours": 0.3334826666347605,
+      "classify": 0.13973066669374626
+    }
+  },
+  "resolution": "640x480",
+  "frames": 300
+}

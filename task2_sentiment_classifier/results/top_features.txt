@@ -1,0 +1,3 @@
+negative : unfunny, pointless, mediocre, generic, poorly, bland, stupid, incoherent, dull, plod, uninspired, pretentious, amateurish, lifeless, gag
+neutral  : discovers, fall love, plan, boyfriend, matt, father, local, patricia, girlfriend, doctor, hunt, fbi, discover, hire, accidentally
+positive : enjoyable, rivet, refresh, thoughtful, mesmerize, heartwarming, beautifully, engross, deadpan, vividly, wonderful, imax, exquisitely, mood, funny movie

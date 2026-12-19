@@ -1,0 +1,29 @@
+{
+  "best_model": "Multinomial NB",
+  "models": {
+    "Logistic Regression": {
+      "cv_f1_macro_mean": 0.7602228800025997,
+      "cv_f1_macro_std": 0.009129212625049293,
+      "test_accuracy": 0.7740185126077243,
+      "test_f1_macro": 0.7760313092828922,
+      "test_f1_weighted": 0.7743032567545368
+    },
+    "Linear SVM": {
+      "cv_f1_macro_mean": 0.7596048475797671,
+      "cv_f1_macro_std": 0.009848448354778067,
+      "test_accuracy": 0.7756144270667092,
+      "test_f1_macro": 0.7772537052241436,
+      "test_f1_weighted": 0.775545280010889
+    },
+    "Multinomial NB": {
+      "cv_f1_macro_mean": 0.7718435178792316,
+      "cv_f1_macro_std": 0.00494816539878835,
+      "test_accuracy": 0.7826364506862432,
+      "test_f1_macro": 0.7850700179553489,
+      "test_f1_weighted": 0.783034617047698
+    }
+  },
+  "n_train": 12529,
+  "n_test": 3133,
+  "seed": 42
+}

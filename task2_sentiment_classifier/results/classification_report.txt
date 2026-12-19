@@ -1,0 +1,11 @@
+Best model: Multinomial NB
+
+              precision    recall  f1-score   support
+
+    negative     0.7386    0.7310    0.7348      1067
+     neutral     0.8890    0.8730    0.8809      1000
+    positive     0.7297    0.7495    0.7395      1066
+
+    accuracy                         0.7826      3133
+   macro avg     0.7858    0.7845    0.7851      3133
+weighted avg     0.7836    0.7826    0.7830      3133

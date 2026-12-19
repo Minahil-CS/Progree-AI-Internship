@@ -1,0 +1,10 @@
+{
+  "runs_per_algorithm": 60,
+  "all_paths_optimal_and_equal": true,
+  "mean_expanded_A*": 641.2666666666667,
+  "mean_expanded_Dijkstra": 3141.0,
+  "node_reduction_pct": 79.58399660405391,
+  "mean_runtime_ms_A*": 2.9523,
+  "mean_runtime_ms_Dijkstra": 11.603366666666666,
+  "runtime_reduction_pct": 74.5565223886171
+}

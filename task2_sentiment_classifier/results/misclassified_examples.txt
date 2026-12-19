@@ -1,0 +1,15 @@
+TRUE=negative PRED=positive | consider the film a celluloid litmus test for the intellectual and emotional pedigree of your date and a giant step backward for a director i admire .
+TRUE=neutral  PRED=positive | based on nicole valery-grossu's european best seller autobiographic novel " bless you , prison " , the film is a true story , with real events and characters .
+TRUE=negative PRED=positive | one of those staggeringly well-produced , joylessly extravagant pictures that keep whooshing you from one visual marvel to the next , hastily , emptily .
+TRUE=positive PRED=negative | legendary irish writer brendan behan's memoir , borstal boy , has been given a loving screen transferral .
+TRUE=negative PRED=positive | whaley's determination to immerse you in sheer , unrelenting wretchedness is exhausting .
+TRUE=positive PRED=negative | you might not want to hang out with samantha , but you'll probably see a bit of yourself in her unfinished story .
+TRUE=positive PRED=negative | neither the funniest film that eddie murphy nor robert de niro has ever made , showtime is nevertheless efficiently amusing for a good while . before it collapses into exactly the kind of buddy cop comedy it set out to lampoon , anyway .
+TRUE=positive PRED=negative | the screenwriters dig themselves in deeper every time they toss logic and science into what is essentially a " dungeons and dragons " fantasy with modern military weaponry . . .
+TRUE=negative PRED=positive | the action is reasonably well-done . . . yet story , character and comedy bits are too ragged to ever fit smoothly together .
+TRUE=positive PRED=negative | while the ideas about techno-saturation are far from novel , they're presented with a wry dark humor .
+TRUE=negative PRED=neutral  | . . . built on the premise that middle-class arkansas consists of monster truck-loving good ol' boys and peroxide blond honeys whose worldly knowledge comes from tv reruns and supermarket tabloids .
+TRUE=negative PRED=positive | the film ultimately offers nothing more than people in an urban jungle needing other people to survive . . .
+TRUE=negative PRED=positive | pumpkin struts about with " courage " pinned to its huckster lapel while a yellow streak a mile wide decorates its back .
+TRUE=negative PRED=neutral  | the movie is dawn of the dead crossed with john carpenter's ghosts of mars , with zombies not as ghoulish as the first and trains not as big as the second .
+TRUE=neutral  PRED=positive | his good looks , charm and overwhelming confidence captured the eye of screen legend norma shearer , who offered him a film role .

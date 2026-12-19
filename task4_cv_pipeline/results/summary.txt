@@ -1,0 +1,8 @@
+Adaptive: P=0.991 R=0.842 F1=0.910 mIoU=0.930 | exact-count frames 55.3% | ID switches 10
+Otsu    : P=0.993 R=0.533 F1=0.693 mIoU=0.938 | exact-count frames 0.0%
+Latency : mean 2.79 ms | median 2.40 | p95 3.86 | max 39.51 | 358 FPS
+  triangle  P=1.000 R=0.807 F1=0.893 (tp 477, fp 0, fn 114)
+  square    P=1.000 R=0.836 F1=0.911 (tp 495, fp 0, fn 97)
+  pentagon  P=0.955 R=0.917 F1=0.935 (tp 275, fp 13, fn 25)
+  circle    P=0.996 R=0.848 F1=0.916 (tp 240, fp 1, fn 43)
+Stage ms/frame: grayscale 0.26, gaussian_blur 0.27, threshold 1.07, morphology 0.55, contours 0.29, classify 0.21
